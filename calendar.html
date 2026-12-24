@@ -1,0 +1,37 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendar | UniEvents</title>
+  <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body id="page-calendar">
+  <!-- Navbar (filled by js/layout.js) -->
+  <div id="nav"></div>
+  <div id="content" class="wrap">
+    <div class="calbar">
+      <div>
+        <button type="button" class="btn ghost sm" id="prev" title="Previous">&lt;</button>
+        <strong id="calTitle"></strong>
+        <button type="button" class="btn ghost sm" id="next" title="Next">&gt;</button>
+      </div>
+      <div class="seg" id="viewSw"><button type="button" id="v-month" class="on">Month</button><button type="button" id="v-week">Week</button></div>
+      <div class="seg" id="scopeSw"><button type="button" id="s-all" class="on">All events</button><button type="button" id="s-mine">My events</button></div>
+    </div>
+    <div class="cal" id="cal"></div>
+    <div class="legend" id="legend"></div>
+    <p class="small"><a href="api/feed.php">View the events as XML</a></p>
+  </div>
+  <!-- Footer (filled by js/layout.js) -->
+  <div id="foot"></div>
+  <script type="text/javascript" src="js/config.js"></script>
+  <script type="text/javascript" src="js/api.js"></script>
+  <script type="text/javascript" src="js/validation.js"></script>
+  <script type="text/javascript" src="js/layout.js"></script>
+  <script type="text/javascript" src="js/events.js"></script>
+  <script type="text/javascript" src="js/xml.js"></script>
+  <script type="text/javascript" src="js/calendar.js"></script>
+</body>
+</html>

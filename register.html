@@ -1,0 +1,74 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register | UniEvents</title>
+  <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body id="page-register">
+  <!-- Navbar (filled by js/layout.js) -->
+  <div id="nav"></div>
+  <div id="content" class="center">
+    <form class="authcard" id="regForm" action="api/auth.php?action=register" method="post">
+      <h2>Create account</h2>
+      <div class="field">
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" />
+        <span class="err" id="err-name"></span>
+      </div>
+      <div class="field">
+        <label for="email">University email</label>
+        <input type="text" id="email" name="email" />
+        <span class="err" id="err-email"></span>
+      </div>
+      <div class="row2">
+      <div class="field">
+        <label for="faculty">Faculty</label>
+        <select id="faculty" name="faculty"><option value="">Choose...</option></select>
+        <span class="err" id="err-faculty"></span>
+      </div>
+      <div class="field">
+        <label for="year">Year</label>
+        <select id="year" name="year"><option value="">Choose...</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+        <span class="err" id="err-year"></span>
+      </div>
+      </div>
+      <div class="field">
+        <label for="pass">Password (8+ characters, letters and numbers)</label>
+        <input type="password" id="pass" name="pass" />
+        <span class="err" id="err-pass"></span>
+      </div>
+      <div class="field">
+        <label for="pass2">Confirm password</label>
+        <input type="password" id="pass2" name="pass2" />
+        <span class="err" id="err-pass2"></span>
+      </div>
+      <div class="check"><input type="checkbox" id="show" /> <label for="show">Show password</label></div>
+      <p class="err" id="formErr"></p>
+      <p><button class="btn block" type="submit">Create account</button></p>
+      <p class="muted small">Already registered? <a href="login.html">Log in</a></p>
+    </form>
+    <form class="authcard hidden" id="codeForm" action="api/auth.php?action=verify" method="post">
+      <h2>Check your email</h2>
+      <p class="muted">We sent a 6-digit code to <strong id="sentTo"></strong>. Look in the spam folder too.</p>
+      <div class="field">
+        <label for="code">Verification code</label>
+        <input type="text" id="code" name="code" maxlength="6" />
+        <span class="err" id="err-code"></span>
+      </div>
+      <p class="err" id="codeErr"></p>
+      <p><button class="btn block" type="submit">Verify</button></p>
+      <p><button class="btn ghost block" type="button" id="resend">Send a new code</button></p>
+    </form>
+  </div>
+  <!-- Footer (filled by js/layout.js) -->
+  <div id="foot"></div>
+  <script type="text/javascript" src="js/config.js"></script>
+  <script type="text/javascript" src="js/api.js"></script>
+  <script type="text/javascript" src="js/validation.js"></script>
+  <script type="text/javascript" src="js/layout.js"></script>
+  <script type="text/javascript" src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>First-time setup | UniEvents</title>
+  <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body id="page-setup">
+  <!-- Navbar (filled by js/layout.js) -->
+  <div id="nav"></div>
+  <div id="content" class="center">
+    <form class="authcard" id="setupForm" action="api/auth.php?action=setup" method="post">
+      <h2>First-time setup</h2>
+      <p class="muted">Create the administrator account. This page works only once.</p>
+      <div class="field">
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" />
+        <span class="err" id="err-name"></span>
+      </div>
+      <div class="field">
+        <label for="email">University email</label>
+        <input type="text" id="email" name="email" />
+        <span class="err" id="err-email"></span>
+      </div>
+      <div class="field">
+        <label for="pass">Password (8+ characters, letters and numbers)</label>
+        <input type="password" id="pass" name="pass" />
+        <span class="err" id="err-pass"></span>
+      </div>
+      <div class="field">
+        <label for="pass2">Confirm password</label>
+        <input type="password" id="pass2" name="pass2" />
+        <span class="err" id="err-pass2"></span>
+      </div>
+      <div class="check"><input type="checkbox" id="show" /> <label for="show">Show password</label></div>
+      <p class="err" id="formErr"></p>
+      <p><button class="btn block" type="submit">Create administrator</button></p>
+    </form>
+  </div>
+  <!-- Footer (filled by js/layout.js) -->
+  <div id="foot"></div>
+  <script type="text/javascript" src="js/config.js"></script>
+  <script type="text/javascript" src="js/api.js"></script>
+  <script type="text/javascript" src="js/validation.js"></script>
+  <script type="text/javascript" src="js/layout.js"></script>
+  <script type="text/javascript" src="js/auth.js"></script>
+</body>
+</html>

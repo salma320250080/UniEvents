@@ -1,0 +1,41 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | UniEvents</title>
+  <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body id="page-login">
+  <!-- Navbar (filled by js/layout.js) -->
+  <div id="nav"></div>
+  <div id="content" class="center">
+    <form class="authcard" id="loginForm" action="api/auth.php?action=login" method="post">
+      <h2>Welcome back</h2>
+      <p class="muted">Log in to register for events</p>
+      <div class="field">
+        <label for="email">University email</label>
+        <input type="text" id="email" name="email" />
+        <span class="err" id="err-email"></span>
+      </div>
+      <div class="field">
+        <label for="pass">Password</label>
+        <input type="password" id="pass" name="pass" />
+        <span class="err" id="err-pass"></span>
+      </div>
+      <div class="check"><input type="checkbox" id="show" /> <label for="show">Show password</label></div>
+      <p class="err" id="formErr"></p>
+      <p><button class="btn block" type="submit">Log in</button></p>
+      <p class="muted small">No account yet? <a href="register.html">Sign up</a></p>
+    </form>
+  </div>
+  <!-- Footer (filled by js/layout.js) -->
+  <div id="foot"></div>
+  <script type="text/javascript" src="js/config.js"></script>
+  <script type="text/javascript" src="js/api.js"></script>
+  <script type="text/javascript" src="js/validation.js"></script>
+  <script type="text/javascript" src="js/layout.js"></script>
+  <script type="text/javascript" src="js/auth.js"></script>
+</body>
+</html>

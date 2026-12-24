@@ -1,0 +1,44 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | UniEvents</title>
+  <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body id="page-index">
+  <!-- Navbar (filled by js/layout.js) -->
+  <div id="nav"></div>
+  <div id="content">
+    <!-- Hero -->
+    <div class="hero">
+      <div class="wrap">
+        <h1>Discover what&#8217;s happening on campus</h1>
+        <p>One place to find, join, and track every university event.</p>
+        <p><a class="btn" href="#events">Browse Events</a> <a class="btn ghost" href="register.html">Create Account</a></p>
+      </div>
+    </div>
+    <!-- Statistics strip -->
+    <div class="stats wrap" id="stats"></div>
+    <!-- Search and filters -->
+    <div class="wrap" id="events">
+      <div class="filters">
+        <input id="q" type="text" title="Search events by name" />
+        <select id="fcat" title="Category"><option value="">All categories</option></select>
+        <select id="ffac" title="Faculty"><option value="">All faculties</option></select>
+        <input id="fdate" type="text" title="Date (YYYY-MM-DD)" />
+      </div>
+      <div class="grid" id="cards"></div>
+    </div>
+  </div>
+  <!-- Footer (filled by js/layout.js) -->
+  <div id="foot"></div>
+  <script type="text/javascript" src="js/config.js"></script>
+  <script type="text/javascript" src="js/api.js"></script>
+  <script type="text/javascript" src="js/validation.js"></script>
+  <script type="text/javascript" src="js/layout.js"></script>
+  <script type="text/javascript" src="js/events.js"></script>
+  <script type="text/javascript" src="js/home.js"></script>
+</body>
+</html>
